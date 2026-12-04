@@ -1,8 +1,6 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="media/logo_dark_mode.svg">
-    <img alt="Logo" src="media/logo_light_mode.svg" width="355">
-  </picture>
+  <img alt="Logo" src="media/logo_light_mode.svg#gh-light-mode-only" width="355">
+  <img alt="Logo" src="media/logo_dark_mode.svg#gh-dark-mode-only" width="355">
 </p>
 
 ----------
