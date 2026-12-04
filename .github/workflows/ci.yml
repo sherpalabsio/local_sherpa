@@ -123,8 +123,8 @@ jobs:
           if [ ! -d "zsh-5.3.1" ]; then
             wget -O zsh-5.3.1.tar.gz https://sourceforge.net/projects/zsh/files/zsh/5.3.1/zsh-5.3.1.tar.gz/download
             tar xf zsh-5.3.1.tar.gz
-            wget -O zsh-5.3.1/config.guess 'https://git.savannah.gnu.org/cgit/config.git/plain/config.guess'
-            wget -O zsh-5.3.1/config.sub 'https://git.savannah.gnu.org/cgit/config.git/plain/config.sub'
+            wget -O zsh-5.3.1/config.guess 'https://raw.githubusercontent.com/gcc-mirror/gcc/master/config.guess'
+            wget -O zsh-5.3.1/config.sub 'https://raw.githubusercontent.com/gcc-mirror/gcc/master/config.sub'
             chmod +x zsh-5.3.1/config.guess zsh-5.3.1/config.sub
           fi
           cd zsh-5.3.1
