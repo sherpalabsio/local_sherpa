@@ -1,7 +1,7 @@
 _sherpa_setup_cd_hook() {
   if [ -n "$ZSH_VERSION" ]; then
     # ======== ZSH ========
-    # shellcheck disable=SC2317
+    # shellcheck disable=SC2317,SC2329
     _sherpa_chpwd_handler() {
       # Did we change directory?
       if [[ -n $OLDPWD && $PWD != "$OLDPWD" ]]; then
@@ -13,7 +13,7 @@ _sherpa_setup_cd_hook() {
     add-zsh-hook chpwd _sherpa_chpwd_handler
   else
     # ======== BASH ========
-    # shellcheck disable=SC2317
+    # shellcheck disable=SC2317,SC2329
     _sherpa_chpwd_handler() {
       # Did we change directory?
       if [[ "$_SHERPA_PREV_PWD" != "$PWD" ]]; then

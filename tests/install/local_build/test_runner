@@ -4,7 +4,7 @@ set -e
 
 CONTAINER_NAME_HOMEBREW="local_sherpa_install_homebrew"
 
-# shellcheck disable=SC2317
+# shellcheck disable=SC2317,SC2329
 cleanup() {
   docker compose down install_homebrew
 }

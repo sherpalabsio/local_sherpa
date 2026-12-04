@@ -241,9 +241,9 @@ assert_undefined "new_alias2" "The new alias2 is removed"
 #                       Stashing and unstashing functions
 # 〰〰〰〰〰〰〰〰〰〰〰〰〰〰〰〰〰〰〰〰〰〰〰〰〰〰〰〰〰〰〰〰〰〰〰〰〰〰〰〰〰〰〰〰〰〰〰
 
-# shellcheck disable=SC2317
+# shellcheck disable=SC2317,SC2329
 existing_function1() { echo "existing_function1 original content"; }
-# shellcheck disable=SC2317
+# shellcheck disable=SC2317,SC2329
 existing_function2() { echo "existing_function2 original content"; }
 
 sherpa::env_stash.stash_functions "$PWD" "existing_function1" \
