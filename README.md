@@ -6,7 +6,7 @@
 ----------
 
 [![CI](https://github.com/sherpalabsio/local_sherpa/actions/workflows/ci.yml/badge.svg)](https://github.com/sherpalabsio/local_sherpa/actions/workflows/ci.yml)
-[![Version](https://img.shields.io/badge/Version-0.2.2-2e3436.svg)](https://github.com/sherpalabsio/local_sherpa/releases)
+[![Version](https://img.shields.io/badge/Version-0.3.0-2e3436.svg)](https://github.com/sherpalabsio/local_sherpa/releases)
 [![Supportedshells](https://img.shields.io/badge/Supported_shells-Zsh,_Bash-2e3436.svg)](#supported-shells)
 
 ## Define folder specific aliases, functions and variables in your shell

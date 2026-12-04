@@ -57,4 +57,4 @@ if [ -n "$ZSH_VERSION" ]; then
   _sherpa_load_env_for_current_dir
 fi
 
-export SHERPA_VERSION="0.2.2"
+export SHERPA_VERSION="0.3.0"

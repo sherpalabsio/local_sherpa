@@ -68,12 +68,12 @@ dist:
 .PHONY: release_process
 release_process:
 	@echo "- Update the version number in lib/init.sh, README.md"
-	@echo "- Commit the changes with: 'Release v0.2.2'"
+	@echo "- Commit the changes with: 'Release v0.3.0'"
 	@echo "- $ make release"
 	@echo "- copy sha256"
 	@echo "- Open the homebrew formula"
 	@echo "- Update the url and sha256"
-	@echo "- Commit the changes with 'Local Sherpa v0.2.2'"
+	@echo "- Commit the changes with 'Local Sherpa v0.3.0'"
 
 .PHONY: release
 release:
