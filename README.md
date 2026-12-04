@@ -77,7 +77,6 @@ For more details see the [Features](#features) section.
 
 ## Tested on
 
-- macOS 14 - Sonoma
 - macOS 15 - Sequoia
 - macOS 26 - Tahoe
 - Ubuntu 22.04
